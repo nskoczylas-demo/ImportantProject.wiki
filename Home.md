@@ -1,2 +1,2 @@
-Welcome to the ImportantProject wiki!
--_-_-_--_-_-_--_-_-_--_-_-_--_-_-_-
+Welcome to the ImportantProject wiki!<br>
+- - - - - - - - - - - - - - - - - - - - - 
